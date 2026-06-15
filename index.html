@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, user-scalable=yes"
+    />
+    <title>Elysian Market | Premium E-commerce</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar (Common across all pages) -->
+    <div class="navbar">
+      <div class="nav-container container">
+        <div class="logo"><i class="fas fa-store"></i> Elysian Market</div>
+        <div class="nav-links" id="navLinks">
+          <a href="#" data-page="home" class="nav-link active">Home</a>
+          <a href="#" data-page="products" class="nav-link">Products</a>
+          <a href="#" data-page="category" class="nav-link">Category</a>
+          <a href="#" data-page="about" class="nav-link">About Us</a>
+          <a href="#" data-page="contact" class="nav-link">Contact Us</a>
+          <a href="#" data-page="search" class="nav-link"
+            ><i class="fas fa-search"></i> Search</a
+          >
+          <a href="#" data-page="cart" class="nav-link cart-icon">
+            <i class="fas fa-shopping-bag"></i>
+            <span class="cart-count" id="cartCountNav">0</span>
+          </a>
+        </div>
+        <div class="mobile-menu-btn" id="mobileMenuBtn">
+          <i class="fas fa-bars"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content Area - Pages will be injected here -->
+    <main class="container" id="appRoot">
+      <!-- Dynamic content loads here -->
+    </main>
+
+    <!-- Footer (Common across all pages) -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4><i class="fas fa-gem"></i> Elysian Market</h4>
+            <p>
+              Your premium destination for curated lifestyle products. Quality,
+              style, and trust.
+            </p>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook-f"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#" data-page="home">Home</a></li>
+              <li><a href="#" data-page="products">Shop</a></li>
+              <li><a href="#" data-page="about">About</a></li>
+              <li><a href="#" data-page="contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Customer Care</h4>
+            <ul>
+              <li><a href="#">FAQs</a></li>
+              <li><a href="#">Returns Policy</a></li>
+              <li><a href="#">Shipping Info</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact Info</h4>
+            <ul class="contact-info">
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 123 Luxury Ave, NY 10001
+              </li>
+              <li><i class="fas fa-phone-alt"></i>8767291726</li>
+              <li><i class="fas fa-envelope"></i>vpawar0087@gmail.com</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2026 Elysian Market — All Rights Reserved. developed by
+            developer vivek
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top Button (Common) -->
+    <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Separate JavaScript file -->
+    <script src="script.js"></script>
+  </body>
+</html>
